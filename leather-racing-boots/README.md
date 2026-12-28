@@ -1,6 +1,6 @@
 # Leather Racing Boots (clothing for Jason)
 
-![Leather Racing Boots in red and black](pictures/red-boots.jpg)
+![Leather Racing Boots in all four colours, version 1.0.0](pictures/banner.jpg)
 
 **[Download Leather-Racing-Boots-v1.0.0.zip](Leather-Racing-Boots-v1.0.0.zip?raw=true)**
 
@@ -51,6 +51,8 @@ Motorcycle racing boots in four colours. They are new items in the thrift shop a
 Free fan mod. Not made or approved by Rockstar Games, Take-Two Interactive or Alpinestars. Alpinestars and its logos belong to their owner.
 
 ## Pictures
+
+![Leather Racing Boots in red and black](pictures/red-boots.jpg)
 
 ![From behind](pictures/back.jpg)
 
