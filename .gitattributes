@@ -1,2 +1,4 @@
 *.zip binary
 *.jpg binary
+# exact copies of the files in the zips: keep every byte
+*/installer-scripts/** -text

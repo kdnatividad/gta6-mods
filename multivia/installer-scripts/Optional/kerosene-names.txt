@@ -1,0 +1,15 @@
+S|6A3DB192|Body|Curb Feelers / Side Pannier Brackets
+S|731D1927|Body|Skid Plates / Crash Guard
+S|707A6C65|Body|Roof Accessories / Top Brackets
+S|050257B2|Body|Rear Bumper Accessories / Crash Guard Bag
+S|A44B452A|Body|Roof Scoops / Tank Bag
+S|11E06EAD|Body|Drag Chutes / Side Panniers
+S|BE7EF588|Body|Roof Spoilers / Rear Luggage
+P|25FED8EF|Mammoth Top Brackets
+P|54799ACA|Mammoth Driving Lights
+P|577A8314|Mammoth Crash Guard
+P|583253E7|Mammoth Tank Bag
+P|6F83D083|Mammoth Side Panniers
+P|A22CB4E1|Mammoth Rear Luggage
+P|D794BD03|Mammoth Crash Guard Bag
+P|EA123700|Mammoth Side Pannier Brackets

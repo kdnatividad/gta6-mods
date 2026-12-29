@@ -18,6 +18,8 @@ Add-on mods for GTA VI 1.0.2.1 on VODKA for Windows. They add new things and rep
 
 Each mod has its own page with the details, and **Check.bat** and **Uninstall.bat** in the zip. All three work together.
 
+Want to know what the installers do before you run them? [Read the scripts](INSTALLER-SCRIPTS.md).
+
 ## Credits
 
 - Mods: Kenny's Garage
